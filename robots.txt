@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jtimpson23232.github.io/how-to-tell-a-real-local-locksmith-from-an-overseas-call-center-scam-arizona-edi/sitemap.xml
